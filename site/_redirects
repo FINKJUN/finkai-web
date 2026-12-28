@@ -1,0 +1,15 @@
+# The system pages that left the site on 28 Dec 2026 go to the main page, so no old link breaks.
+/sap / 301
+/sap.html / 301
+/oracle / 301
+/oracle.html / 301
+/quickbooks / 301
+/quickbooks.html / 301
+/terms /legal#terms 301
+/cookies /legal#cookies 301
+/security /legal#security 301
+# The old product demo and tour show the product that this site no longer sells.
+/demo / 301
+/demo/* / 301
+/tour / 301
+/tour/* / 301
